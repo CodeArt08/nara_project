@@ -1,0 +1,77 @@
+.formulaire {
+    display: flex;
+    flex-direction: column;
+    /* row-gap: 30px; */
+    justify-content: space-between;
+    margin-left: 70px;
+    height: 68.5vh;
+
+    box-shadow: 5px 10px 15px 0px rgba(0, 0, 0, 0.2);
+    background-color: white;
+    border-radius: 10px;
+    width: 350px;
+    height: 68.5vh;
+    padding: 40px 57px;
+}
+
+
+.loginTitre {
+    font-size: 21px;
+    text-align: center;
+    font-family: sans-serif;
+    color: rgb(36, 10, 83);
+    margin-right: 8px;
+}
+
+.form-label {
+    font-family: sans-serif;
+    font-size: 14px;
+    color: rgb(62, 61, 61);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+.form-control:hover,
+.form-control:active,
+.form-control:focus,
+.form-control {
+    background: none;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid rgb(48, 20, 101) !important;
+    font-family: sans-serif;
+    font-size: 14px;
+    color: rgb(62, 61, 61);
+}
+
+input::placeholder {
+    color: #8888887f;
+    opacity: 1;
+}
+
+.bestOf {
+
+    margin-left: 50px;
+}
+
+.btnAjout {
+    width: 200px;
+    height: 40px;
+    border-radius: 3px;
+    border: none;
+    font-family: sans-serif;
+    font-size: 16px;
+    background-color: rgb(48, 20, 101);
+    color: white;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+.end {
+    cursor: pointer;
+    margin-left: 140px;
+    color: rgb(62, 61, 61);
+}

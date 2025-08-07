@@ -1,0 +1,238 @@
+.head {
+    display: flex;
+    column-gap: 60px;
+}
+
+.ajout {
+    display: flex;
+    align-items: center;
+    column-gap: 15px;
+    border-radius: 10px;
+    border: 2px solid rgb(34, 4, 91);
+    background-color: white;
+    cursor: pointer;
+    height: 40px;
+    width: 120px;
+    margin-top: 66px;
+    margin-left: 100px;
+    padding: 20px 20px 20px 12px;
+  
+    font-size: 16px;
+    color: rgb(34, 4, 91);
+   
+}
+
+
+.AllCard {
+    display: flex;
+    column-gap: 40px;
+    margin-top: 30px;
+    margin-right: 0px;
+}
+
+.SingleCard {
+    display: flex;
+    width: 200px;
+    height: 80px;
+    /* margin-left: 5px; */
+}
+
+.content {
+    display: flex;
+    column-gap: 10px;
+    align-items: center;
+    background-color: white;
+    border-radius: 10px;
+    width: 100%;
+    padding: 0px 0px 0px 20px;
+}
+
+.card_content {
+    display: flex;
+    flex-direction: column;
+    margin-left: 25px;
+    row-gap: 10px;
+    /* padding-left: 20px; */
+    position: relative;
+    padding-left: 5px;
+}
+.card_content::before{
+    content: "";
+    position: absolute;
+    left: -10px;
+    top: 2px;
+    width: 2px;
+    height: 40px;
+    background-color: rgba(34, 4, 91, 0.458);
+}
+/* .card_icon{
+    margin-top: 5px;
+} */
+
+.SingleCard:nth-child(1) {
+    background-color: rgb(34, 4, 91);
+    padding-left: 4px;
+    border-radius: 10px;
+}
+
+.SingleCard:nth-child(2) {
+    background-color: rgb(8, 204, 207);
+    padding-left: 4px;
+    border-radius: 10px;
+}
+
+.SingleCard:nth-child(3) {
+    background-color: rgb(212, 45, 48);
+    padding-left: 4px;
+    border-radius: 10px;
+}
+
+.SingleCard:nth-child(4) {
+    background-color: rgb(141, 39, 175);
+    padding-left: 4px;
+    border-radius: 10px;
+}
+
+.title {
+    color: rgb(34, 4, 91);
+    font-size: 14px;
+}
+.number{
+    color: rgb(34, 4, 91);
+    margin-left: 20px;
+    font-size: 14px;
+}
+.table {
+    position: relative;
+    top: 90px;
+    left: 140px;
+    border-collapse: collapse;
+    width: 80%;
+}
+
+tbody {
+    background-color: white;
+}
+
+th {
+    padding: 10px 30px;
+    font-size: 15px;
+    background-color: rgb(48, 20, 101);
+    /* padding: 20px 30px 10px 30px; */
+    border: none;
+    color: rgb(245, 245, 245);
+}
+
+td {
+    font-size: 14px;
+    border: none;
+    padding: 10px 30px;
+    text-align: center;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+    max-width: 150px;
+}
+
+/* Coloration alternée des lignes */
+tr:nth-child(even) {
+    background-color: #f0ebeb;
+}
+
+/* Animation sur le survol */
+.table tbody tr {
+    transition: background-color 0.3s, transform 0.2s, color 0.3s;
+    cursor: pointer;
+}
+
+/* Survol */
+.table tbody tr:hover {
+    background-color: rgba(48, 20, 101, 0.664);
+    transform: scale(1.02);
+    color: white;
+}
+
+.table tbody tr:hover td {
+    color: white;
+}
+
+.action {
+    display: flex;
+    justify-content: space-around;
+}
+
+/* Modal */
+
+.blur-background {
+    filter: blur(5px);
+    pointer-events: none;
+}
+
+.formulaire {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000; /* Assurez-vous qu'il est au-dessus du flou */
+}
+.tab{
+    display: flex;
+    flex-direction: column;
+}
+
+.pagination {
+    margin-top: 100px;
+    margin-left: 140px;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+  
+  .pagination ul {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .pagination li {
+    display: flex;
+  }
+  
+  .pagination button {
+    padding: 8px 14px;
+    border-radius: 10px;
+    background: white;
+    border: 2px solid #5c1d9d;
+    color: #5c1d9d;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .pagination button:hover:not(:disabled) {
+    background: #5c1d9d;
+    color: white;
+  }
+  
+  .pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+  
+  .pagination .active-page {
+    background: #5c1d9d;
+    color: white;
+    border: 2px solid #5c1d9d;
+  }
+  

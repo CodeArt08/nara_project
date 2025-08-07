@@ -1,0 +1,26 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+}
+
+.Layout{
+   display: flex;  
+   min-height: 100vh; /* 100% de la hauteur de la fenêtre */
+   width: 100%;
+   background-color: rgb(241, 238, 238); /* Remplace par la couleur de ton choix */ 
+}
+.container{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  /* color: unset; */
+}

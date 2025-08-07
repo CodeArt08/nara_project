@@ -1,0 +1,73 @@
+.topnav{
+    display: flex;
+    justify-content: stretch;
+    background-color: white;
+    height: 50px;
+    margin-left: 20px;
+    border-radius: 0px 0px 0px 20px;
+    align-items: center;
+}
+.intro{
+    font-size: 14px;
+    color: rgb(34, 4, 91);
+    margin-left: 15px;
+}
+.formsearch{
+    display: flex;
+    margin-left: 40px;
+    /* margin-top: 10px; */
+    background-color: rgb(232, 224, 224);
+    height: 25px;
+    width: 195px;
+    border-radius: 8px;
+}
+
+.btnsearch{
+    background: none;
+    border: none;
+    border-radius: 40%;
+    
+}
+.inputsearch:hover,
+.inputsearch:active,
+.inputsearch:focus,
+.inputsearch {
+    background: none;
+    border: none;
+    outline: none;
+    font-family: sans-serif;
+    font-size: 12px;
+    color: rgb(0, 0, 0);
+    height: 22px;
+    width: 200px;
+    padding-left: 10px;
+}
+
+input::placeholder {
+    color: #2929297f;
+    opacity: 1;
+}
+
+.bar{
+    /* margin-left: 70px; */
+    position: relative;
+    font-size: 15px;
+    /* font-family: sans-serif; */
+    color: rgb(28, 3, 73);
+    margin-left: 64px;
+    padding-left: 10px;
+}
+.bar::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -6px;
+    width: 2px;
+    height: 30px;
+    background-color: rgb(34, 4, 91);
+  }
+  .logo{
+    display: flex;
+    column-gap: 30px;
+    margin-left: 420px;
+  }
